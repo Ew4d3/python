@@ -7,3 +7,8 @@ def factorial_calc(factorial):
         return factorial*factorial_calc(factorial-1)
 
 print(factorial_calc(factorial))
+
+
+
+
+
