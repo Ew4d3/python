@@ -26,3 +26,6 @@ def is_palindrome(num):
 
 print(f"Number {number1} is {'a palindrome' if is_palindrome(number1) else 'not a palindrome'} number")
 print(f"Number {number2} is {'a palindrome' if is_palindrome(number2) else 'not a palindrome'} number")
+
+
+
